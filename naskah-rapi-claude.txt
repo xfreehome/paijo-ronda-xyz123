@@ -1,0 +1,119 @@
+PAIJO RONDA KUBURAN
+NASKAH VO, target 2:50 (Claude: perkiraan 2:52, 373 kata, pisuhan narator 5x)
+Chat Claude: https://claude.ai/chat/b2d1519b-13fb-3a01-a13b-209ddb4e6105
+
+Cara baca:
+- Sing diwaca mung baris NARATOR, PAIJO, KARYO, SWARA TENGAH, BAPAK.
+- (normal) = jelas, biasa. (cepat) = debat, cepet nanging cetho. (lambat) = horor, alon.
+- [JEDA], [SFX] = angka detik. [VISUAL] ora diwaca.
+
+1. TAWAR-MENAWAR (0:00-0:22)
+[VISUAL] Bengi. Paijo teka nggawa senter lan kresek gorengan. Karyo wis lungguh nang pos, topi merah. Mburine pos kuburan, ora ono tembok, ora ono pager, nisane ketok kabeh.
+[SFX] Jangkrik.
+NARATOR (normal): Paijo butuh duit, emoh kerja abot. Karyo nawakke seket ewu sewengi, mung jogo. Jancuk, mburine pos kuwi kuburan.
+PAIJO (cepat): Mburi kuburan kok seket ewu? Ndasmu kuwi.
+KARYO (cepat): Kuburan lawas, Jo. Sing mati wis pindah kabeh.
+PAIJO (cepat): Pindah nang endi, cok?
+KARYO (cepat): Yo kuwi, makane sepi.
+PAIJO (cepat): Seket ewu yo. Nek ono opo-opo, aku mlayu dhisik.
+KARYO (cepat): Tenang, aku sing mburi.
+PAIJO (cepat): Kowe mulih, gathel. Sing ronda aku.
+KARYO (cepat): Yo kuwi maksudku.
+[VISUAL] Paijo ndelok dompet kosong, lungguh ujung bangku paling adoh soko kuburan. Kresek gorengan nang sebelahe.
+[SFX] Kentongan obah dhewe, alon.
+
+2. ATURAN OJO NOLEH (0:22-0:58)
+[VISUAL] Karyo ngadeg arep mulih, raine serius. Paijo lungguh, kopi lan gorengan nang sebelahe. HP jam 23:00.
+NARATOR (normal): Sadurunge mulih, Karyo ninggal aturan siji.
+KARYO (lambat): Siji maneh, Jo. Jam rolas bengi, nek tiang pos diketuk ping telu... ojo noleh.
+PAIJO (cepat): Kowe mau jare kuburane wis sepi?
+KARYO (cepat): Sepi, Jo. Mung ngetuk.
+PAIJO (cepat): Kuwi luwih medeni, asu.
+KARYO (lambat): Sing ngetuk kuwi wis lungguh nang sebelahmu.
+PAIJO (normal): ...Cocotmu, Yo.
+[JEDA 1]
+[VISUAL] Karyo mulih nang petengan. Paijo dhewekan. Senter nyorot kucing ireng nang nisan, matane murup.
+NARATOR (lambat): Mung kucing. Senter mati, murup maneh... kucinge ilang. Swarane pindah nang bangku sebelah Paijo. Kosong. Nanging gorengane kari papat. Mau limo.
+PAIJO (lambat): ...Aku mau mangan piro yo?
+NARATOR (normal): Lha sing mangan siji mau sopo, cok?
+[SFX] Jangkrik mandheg kabeh.
+
+3. KETUKAN PING TELU (0:58-1:20)
+[VISUAL] Jam 23:50. Karyo bali nggawa mie cup loro. Paijo ujung kiwa, Karyo ujung tengen, tengah kosong.
+KARYO (cepat): Piye, aman?
+PAIJO (cepat): Aman. Mung kucinge pinter, iso ilang.
+KARYO (cepat): Kucing ngendi? Kene ora ono kucing.
+[SFX] Tok.
+KARYO (normal): Angin.
+[SFX] Tok.
+PAIJO (cepat): Angine iso ngetuk ping loro, cok?
+[SFX] HP muni, jam 00:00. Tok. Mie Karyo tiba.
+NARATOR (lambat): Ping telu. Soko bangku tengah sing kosong, cok... ono swara wadon.
+SWARA TENGAH (lambat): Jo...
+PAIJO (normal): Yo, kowe sing ngomong?
+KARYO (cepat): Aku meneng ket mau, asu.
+SWARA TENGAH (lambat): Paijo...
+PAIJO (lambat): Dheweke ngerti jenengku.
+
+4. LUNGGUH BERTIGA (1:20-2:14)
+[VISUAL] Kamera geser alon. Sosok ireng dhuwur lungguh nang antarane Paijo lan Karyo, sirahe miring, rambut nutupi rai, sikile nggantung ora napak lemah.
+NARATOR (lambat): Bangku tengah ora kosong, gathel.
+PAIJO (lambat): Yo, kowe lungguh nang endi?
+KARYO (lambat): Aku nang kene, ujung.
+PAIJO (cepat): Lha sing nang tengah ki sopo?
+KARYO (lambat): Ojo noleh, Jo.
+SWARA TENGAH (lambat): Karyo...
+KARYO (lambat): ...Jancuk.
+PAIJO (cepat): Jenengmu barang ngerti.
+[VISUAL] Sosok noleh nang Paijo, geser nyedhak. Bangku krek.
+PAIJO (cepat): Yo, bangkune entek.
+KARYO (lambat): Monggo... gorengan.
+[VISUAL] Karyo nyodorke gorengan nang tengah tanpa noleh. Gorengan ilang siji.
+[SFX] Ngunyah alon. Krek. Krek.
+[VISUAL] Ngunyah mandheg. Sosok noleh nang Karyo.
+KARYO (normal): Monggo, tambah.
+PAIJO (cepat): Kuwi jatahku.
+KARYO (cepat): Jatahmu opo nyawamu, pilih.
+PAIJO (cepat): Monggo, entekno sisan.
+[VISUAL] Kresek geser dhewe. Kamera mudhun: sikile Paijo napak, Karyo napak, sing tengah nggantung obah koyo wong seneng.
+[SFX] Ngunyah luwih cepet.
+NARATOR (normal): Asu, sikile seneng tenan.
+PAIJO (lambat): Yo. Sikile ora napak.
+KARYO (cepat): Ojo ndelok mudhun, asu.
+[SFX] Ngunyah mandheg. [JEDA 2]
+SWARA TENGAH (lambat): Suwun...
+PAIJO LAN KARYO (normal): Sami-sami.
+SWARA TENGAH (lambat): Sesuk... maneh yo...
+PAIJO (cepat): Sesuk aku ora ronda.
+KARYO (cepat): Iyo-iyono wae, cok.
+PAIJO (normal): Iyo. Sesuk tak gawakke maneh.
+NARATOR (lambat): Sosok kuwi ngadeg, luwih dhuwur soko pos... terus ilang nang antarane nisan.
+[SFX] Jangkrik muni maneh, siji-siji.
+PAIJO (lambat): Wis lungo?
+KARYO (normal): Wis.
+[VISUAL] Paijo ngadeg, sarunge copot ketinggalan nang bangku, mlaku nganggo kolor.
+NARATOR (normal): Wani ronda mburi kuburan, mulih nganggo kolor.
+KARYO (cepat): Jo, sarungmu!
+PAIJO (cepat): Sesuk wae. Aku wis janji sesuk bali.
+
+5. ESUK LAN ENDING (2:14-2:52)
+[VISUAL] Esuk. Paijo nganggo kolor, Karyo nang mburine. Sarunge dilipat rapi nang bangku tengah.
+NARATOR (normal): Esuke, sarunge wis dilipat rapi.
+PAIJO (cepat): Kowe sing njupuk.
+KARYO (cepat): Sarungmu, cok.
+NARATOR (lambat): Teles. Ono bekas tangan cilik, koyo lagi wae dicekel.
+PAIJO (cepat): Jancuk! Ora sido.
+NARATOR (normal): Bapak tuwo teka menehi Paijo seket ewu. Jarene, wis suwe ora ono sing wani ronda.
+PAIJO (normal): Biyen sing ronda sopo, Pak?
+BAPAK (lambat): Jenenge Paijo uga. Ilang nang kene. Ora tau mulih.
+KARYO (cepat): Sesuk bengi maneh yo, Jo. Bayarane mundak, satus ewu.
+PAIJO (cepat): Ora. Aku pengen sugih, tapi pengen urip barang. Kowe wae sing ronda, cok.
+NARATOR (lambat): Bengine, Karyo ronda dhewe, lungguh nang bangku tengah. Jam rolas...
+[SFX] Tok. Tok. Tok.
+[VISUAL] Kamera zoom Karyo mesem, ora noleh, nyodorke gorengan nang bangku sebelah.
+KARYO (lambat): Monggo...
+[VISUAL] Potong ireng. Teks: TAMAT?
+
+DIHAPUS CLAUDE: catatan pisuhan pembuka/penutup; dialog "Wong mati kok pindah?", "Nek bengi ono sing metu piye?", "ora tau bengok-bengok", balasan bengok-bengok, "Gesero nang kene", "Ngajak mangan bareng?", "Dheweke mangan/Sing penting ora mangan awake dhewe", "Bangku iki mau kosong, gathel", "Aku wis kadung ndelok", "Ayo mulih/Sikilku isih ora iso obah"; narasi Paijo senang dibayar duduk, "Kanca kok gorengan", "Aturan sing muni koyo guyon", pengulangan jam/sunyi/mie, "Paijo takon biyen sing ronda sapa".
+DIUBAH: arahan kamera/aksi narator dipindah VISUAL/SFX; narasi dipendekkan alur sama; urutan gorengan dan sarung dibetulkan; ejaan sapa->sopo, tuwa->tuwo; timecode dihitung ulang; pisuhan narator ditambah satu "cok" pas swara wadon (total 5).
+CATATAN CLAUDE: ending "bekas tangan cilik" padahal sosok dhuwur gedhe, dibiarkan; kalau durasi boleh 3:10, kembalikan "Ngajak mangan bareng?" dan "Sikilku isih ora iso obah".
